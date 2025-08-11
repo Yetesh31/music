@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Music Clone - JioSaavn Style</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🎵 JioSaavn</div>
+    <nav>
+      <a href="#">Music</a>
+      <a href="#">Podcasts</a>
+      <a href="#">Pro</a>
+    </nav>
+    <input type="text" class="search" placeholder="Search" />
+    <div class="actions">
+      <select>
+        <option>Hindi</option>
+        <option>English</option>
+        <option>Telugu</option>
+      </select>
+      <button>Log In</button>
+      <button>Sign Up</button>
+    </div>
+  </header>
+
+  <main>
+    <aside>
+      <h4>BROWSE</h4>
+      <ul>
+        <li>New Releases</li>
+        <li>Top Charts</li>
+        <li>Top Playlists</li>
+        <li>Podcasts</li>
+        <li>Top Artists</li>
+        <li>Radio</li>
+      </ul>
+      <h4>LIBRARY</h4>
+      <ul>
+        <li>History</li>
+        <li>Liked Songs</li>
+        <li>Albums</li>
+        <li>Podcasts</li>
+        <li>Artists</li>
+      </ul>
+      <button class="playlist">+ New Playlist</button>
+    </aside>
+
+    <section class="content">
+      <h2>Trending Now</h2>
+      <div class="card-grid">
+        <!-- Example song card -->
+        <div class="card">
+          <img src="https://c.saavncdn.com/019/Ganesh-Bhakti-2021-20210911043419-500x500.jpg" alt="Ganesh" />
+          <p class="song-title">Ganesh</p>
+          <p class="artist">176.8K Fans</p>
+        </div>
+        <div class="card">
+          <img src="https://c.saavncdn.com/477/Meerai-Bhakti-Mantra-Hindi-2022-20221210034200-500x500.jpg" alt="Mantra" />
+          <p class="song-title">Meerai Bhakti Mantra</p>
+          <p class="artist">R sanju</p>
+        </div>
+        <!-- Add more cards similarly -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="player-bar">
+    <div class="controls">
+      <i class="fa-solid fa-shuffle"></i>
+      <i class="fa-solid fa-backward-step"></i>
+      <i class="fa-solid fa-play-circle"></i>
+      <i class="fa-solid fa-forward-step"></i>
+      <i class="fa-solid fa-repeat"></i>
+    </div>
+    <div class="time">
+      <span>0:00 / 0:00</span>
+    </div>
+    <div class="volume">
+      <i class="fa-solid fa-volume-high"></i>
+      <input type="range" min="0" max="100" />
+    </div>
+  </footer>
+</body>
+</html>

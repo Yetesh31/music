@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1em 2em;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #00b894;
+}
+
+nav a {
+  margin: 0 1em;
+  text-decoration: none;
+  color: #333;
+}
+
+.search {
+  width: 300px;
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.actions select,
+.actions button {
+  padding: 0.5em 1em;
+  border: none;
+  background-color: #f1f1f1;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+main {
+  flex: 1;
+  display: flex;
+}
+
+aside {
+  width: 220px;
+  background-color: #f9f9f9;
+  padding: 1em;
+  border-right: 1px solid #ddd;
+}
+
+aside h4 {
+  margin-bottom: 0.5em;
+  font-size: 0.9em;
+  color: #555;
+}
+
+aside ul {
+  list-style: none;
+  margin-bottom: 1em;
+}
+
+aside ul li {
+  margin: 0.5em 0;
+  cursor: pointer;
+  color: #333;
+}
+
+.playlist {
+  padding: 0.5em;
+  background-color: #00b894;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.content {
+  flex: 1;
+  padding: 1em;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1em;
+  margin-top: 1em;
+}
+
+.card {
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.song-title {
+  font-weight: bold;
+  margin-top: 0.5em;
+}
+
+.artist {
+  font-size: 0.85em;
+  color: #666;
+}
+
+.player-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5em 2em;
+  background-color: #eee;
+  border-top: 1px solid #ccc;
+}
+
+.controls i {
+  margin: 0 0.5em;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+
+.volume input {
+  vertical-align: middle;
+}
